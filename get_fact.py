@@ -24,7 +24,7 @@ def get_fact():
     print(results)
 
     if not results:
-        return "Нет результатов"
+        return "No results"
 
     # 2. берём случайную статью
     random_page = random.choice(results)
@@ -38,4 +38,4 @@ def get_fact():
         return "Error"
 
     data = summary_response.json()
-    return data.get("extract", "Нет текста")
+    return data.get("extract", "No text")
